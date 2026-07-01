@@ -1,0 +1,243 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "project": "Security cameras",
+      "owner": "Both",
+      "start": "Jun 10",
+      "days": 2.0,
+      "end": "Jun 11",
+      "wknd": false,
+      "notes": "No dependency"
+    },
+    {
+      "id": "3",
+      "project": "Review drawings & submit for permit",
+      "owner": "Ali+John",
+      "start": "Jun 12",
+      "days": 1.0,
+      "end": "Jun 12",
+      "wknd": false,
+      "notes": "Drawings received Fri 6/12"
+    },
+    {
+      "id": "8",
+      "project": "Assemble & build remaining grow benches",
+      "owner": "Dusty",
+      "start": "Jun 12",
+      "days": 5.0,
+      "end": "Jun 18",
+      "wknd": false,
+      "notes": "No dependency"
+    },
+    {
+      "id": "2",
+      "project": "Order remaining CO2 controller parts",
+      "owner": "John",
+      "start": "Jun 15",
+      "days": 1.0,
+      "end": "Jun 15",
+      "wknd": false,
+      "notes": "~2 hrs effort; review w/ Dusty before ordering"
+    },
+    {
+      "id": "4",
+      "project": "Order remaining equipment & materials",
+      "owner": "Ali+John",
+      "start": "Jun 17",
+      "days": 1.0,
+      "end": "Jun 17",
+      "wknd": false,
+      "notes": "~1/2 day; after permit received"
+    },
+    {
+      "id": "18",
+      "project": "Seal the concrete floor",
+      "owner": "Dusty",
+      "start": "Jun 19",
+      "days": 3.0,
+      "end": "Jun 21",
+      "wknd": true,
+      "notes": "Fri PM + weekend so trades aren't disrupted"
+    },
+    {
+      "id": "9",
+      "project": "Glue trays for grow benches",
+      "owner": "Dusty (John AM)",
+      "start": "Jun 22",
+      "days": 1.0,
+      "end": "Jun 22",
+      "wknd": false,
+      "notes": "After #8 (benches built)"
+    },
+    {
+      "id": "10",
+      "project": "Assemble all nutrient emitters",
+      "owner": "Both",
+      "start": "Jun 23",
+      "days": 5.0,
+      "end": "Jun 29",
+      "wknd": false,
+      "notes": "After #8 & #9; est. 3-5 days (plan 5)"
+    },
+    {
+      "id": "13a",
+      "project": "Env controllers (TrolMaster) - rough-in",
+      "owner": "Both",
+      "start": "Jun 30",
+      "days": 3.0,
+      "end": "Jul 2",
+      "wknd": false,
+      "notes": "During rough-in framing"
+    },
+    {
+      "id": "5",
+      "project": "Layout backing + switches/elec at penetrations",
+      "owner": "John",
+      "start": "Jul 3",
+      "days": 1.0,
+      "end": "Jul 3",
+      "wknd": false,
+      "notes": "~1/2 day; after rough-in framing"
+    },
+    {
+      "id": "6",
+      "project": "Install backing for all mounted equipment",
+      "owner": "Both",
+      "start": "Jul 6",
+      "days": 2.0,
+      "end": "Jul 7",
+      "wknd": false,
+      "notes": "After rough-in framing"
+    },
+    {
+      "id": "11",
+      "project": "HVAC mini-split rough-in install",
+      "owner": "Both",
+      "start": "Jul 8",
+      "days": 3.0,
+      "end": "Jul 10",
+      "wknd": false,
+      "notes": "After rough-in framing + inspection"
+    },
+    {
+      "id": "7",
+      "project": "Set up RO equipment",
+      "owner": "Both",
+      "start": "Jul 13",
+      "days": 5.0,
+      "end": "Jul 17",
+      "wknd": false,
+      "notes": "3 days flexible + final 2 days after framing"
+    },
+    {
+      "id": "14",
+      "project": "Vapor barrier installation",
+      "owner": "Both (+GC)",
+      "start": "Jul 20",
+      "days": 2.0,
+      "end": "Jul 21",
+      "wknd": false,
+      "notes": "Right before wall paneling install"
+    },
+    {
+      "id": "12",
+      "project": "HVAC mini-split final install",
+      "owner": "Both",
+      "start": "Jul 23",
+      "days": 1.0,
+      "end": "Jul 23",
+      "wknd": false,
+      "notes": "After wall paneling complete"
+    },
+    {
+      "id": "13b",
+      "project": "Env controllers (TrolMaster) - final install",
+      "owner": "Both",
+      "start": "Jul 24",
+      "days": 1.0,
+      "end": "Jul 24",
+      "wknd": false,
+      "notes": "After wall paneling complete"
+    },
+    {
+      "id": "15",
+      "project": "Light fixture installation",
+      "owner": "Both",
+      "start": "Jul 27",
+      "days": 3.0,
+      "end": "Jul 29",
+      "wknd": false,
+      "notes": "After electrician sets 1st light / wall paneling"
+    },
+    {
+      "id": "16",
+      "project": "Set benches & trays in flower rooms",
+      "owner": "Both",
+      "start": "Jul 30",
+      "days": 1.0,
+      "end": "Jul 30",
+      "wknd": false,
+      "notes": "Flower rooms completely built out"
+    },
+    {
+      "id": "17",
+      "project": "Connect emitters back to the solenoid",
+      "owner": "Both",
+      "start": "Jul 31",
+      "days": 1.0,
+      "end": "Jul 31",
+      "wknd": false,
+      "notes": "After #16 (benches/trays in rooms)"
+    }
+  ],
+  "milestones": [
+    {
+      "name": "Permit received",
+      "date": "Jun 17"
+    },
+    {
+      "name": "Rough-in framing complete",
+      "date": "Jul 3"
+    },
+    {
+      "name": "Framing inspection passed",
+      "date": "Jul 7"
+    },
+    {
+      "name": "Wall paneling complete",
+      "date": "Jul 22"
+    },
+    {
+      "name": "Flower rooms built out",
+      "date": "Jul 24"
+    },
+    {
+      "name": "Substantial completion / CO",
+      "date": "Jul 31"
+    }
+  ],
+  "target": {
+    "name": "Plants In Ground (Target)",
+    "date": "Monday, August 3, 2026"
+  },
+  "misc": [
+    "Update supporting CUP documentation based on revised drawings",
+    "Print Ready Set of Drawings & CUP docs for Submittal",
+    "Email our revised floor plan to get updated SAC determination letter",
+    "Complete It's a Wash Paperwork",
+    "Create HVAC materials list based on revised drawings",
+    "Add new HVAC items to B. Breakdown",
+    "Purchase new HVAC items",
+    "Return Irrigation Controller to Hydrobuilder",
+    "Purchase Items to complete construction such as interior security cameras, remaining irrigation components, etc...",
+    "Purchase Trolmaster items for fans",
+    "Purchase runs of wire to connect Trolmaster",
+    "Mechanical Permit Paperwork Submit to City",
+    "Put trash in new dumpster",
+    "'Authorized Personnel Only' signage for restricted access areas as mentioned in FPORs",
+    "Bring Shelves from Orkla",
+    "Pull Inflatable boat, trolling motor, frame, battery box, etc. together for Dusty",
+    "Menard's Rebates - Take all the debit/ credit cards that we've purchased items with to the store and print all the receipts. Rebate forms can be filled out online and printed, but everything will need to be mailed to receive our rebate, that will also be sent in the mail."
+  ]
+}

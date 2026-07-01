@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MN Cultivation Facility — Build-Out Roadmap</title>
+<style>
+  :root {
+    --purple: #7c5cbf;
+    --blue: #3b82c4;
+    --green: #4caf7d;
+    --teal: #2ba3a3;
+    --orange: #e08b2f;
+    --ink: #1f2430;
+    --muted: #626b7a;
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --border: #e3e6eb;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  header {
+    background: linear-gradient(135deg, #1f2430, #343d52);
+    color: #fff;
+    padding: 40px 24px 32px;
+  }
+  header .wrap { max-width: 1000px; margin: 0 auto; }
+  header h1 { margin: 0 0 6px; font-size: 1.6rem; font-weight: 650; }
+  header p.sub { margin: 0; color: #c4c9d6; font-size: 0.95rem; }
+  .target-banner {
+    max-width: 1000px; margin: -20px auto 0; padding: 18px 24px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(20,20,30,0.08);
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+  }
+  .target-banner .label { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; }
+  .target-banner .value { font-size: 1.15rem; font-weight: 650; color: var(--orange); }
+  main { max-width: 1000px; margin: 0 auto; padding: 32px 24px 64px; }
+  section { margin-bottom: 44px; }
+  h2 { font-size: 1.15rem; margin: 0 0 16px; padding-bottom: 8px; border-bottom: 2px solid var(--border); }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 20px; font-size: 0.85rem; color: var(--muted); }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .swatch { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+
+  /* Timeline */
+  .timeline { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; overflow-x: auto; }
+  .row { display: flex; align-items: center; margin-bottom: 8px; font-size: 0.82rem; }
+  .row .name { width: 230px; flex-shrink: 0; color: var(--ink); padding-right: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .track { position: relative; flex-grow: 1; height: 22px; background: #f0f1f4; border-radius: 5px; min-width: 480px; }
+  .bar { position: absolute; top: 0; height: 100%; border-radius: 5px; color: #fff; font-size: 0.72rem; display: flex; align-items: center; padding: 0 8px; white-space: nowrap; overflow: hidden; }
+  .milestone-row .track { background: transparent; }
+  .diamond { position: absolute; top: 3px; width: 16px; height: 16px; background: var(--orange); transform: rotate(45deg); border-radius: 3px; }
+
+  /* Table */
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; font-size: 0.88rem; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--border); }
+  th { background: #fafbfc; color: var(--muted); font-weight: 600; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; }
+  tr:last-child td { border-bottom: none; }
+  .owner-tag { display: inline-block; padding: 2px 9px; border-radius: 20px; color: #fff; font-size: 0.75rem; font-weight: 600; }
+  .wknd-tag { color: var(--orange); font-weight: 600; font-size: 0.75rem; }
+
+  /* Milestone cards */
+  .milestones { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+  .m-card { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--orange); border-radius: 10px; padding: 14px 16px; }
+  .m-card .date { font-size: 0.78rem; color: var(--orange); font-weight: 700; text-transform: uppercase; }
+  .m-card .name { margin-top: 4px; font-size: 0.92rem; }
+
+  /* Misc list */
+  ul.misc { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  ul.misc li { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; font-size: 0.88rem; display: flex; gap: 10px; align-items: flex-start; }
+  ul.misc li::before { content: "○"; color: var(--muted); flex-shrink: 0; }
+
+  footer { max-width: 1000px; margin: 0 auto; padding: 0 24px 40px; color: var(--muted); font-size: 0.8rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>MN Cultivation Facility — Owner Build-Out Schedule</h1>
+    <p class="sub">Internal roadmap for construction &amp; setup tasks — John, Dusty &amp; Ali</p>
+  </div>
+</header>
+
+<div class="target-banner">
+  <div>
+    <div class="label">Target Milestone</div>
+    <div class="value" id="target-name">—</div>
+  </div>
+  <div>
+    <div class="label">Date</div>
+    <div class="value" id="target-date">—</div>
+  </div>
+</div>
+
+<main>
+
+  <section>
+    <h2>Timeline</h2>
+    <div class="legend">
+      <span><span class="swatch" style="background:var(--purple)"></span>John + Dusty</span>
+      <span><span class="swatch" style="background:var(--blue)"></span>John</span>
+      <span><span class="swatch" style="background:var(--green)"></span>Dusty</span>
+      <span><span class="swatch" style="background:var(--teal)"></span>Ali + John</span>
+      <span><span class="swatch" style="background:var(--orange)"></span>Construction Milestone</span>
+    </div>
+    <div class="timeline" id="timeline"></div>
+  </section>
+
+  <section>
+    <h2>Construction Milestones</h2>
+    <div class="milestones" id="milestones"></div>
+  </section>
+
+  <section>
+    <h2>Full Task List</h2>
+    <table>
+      <thead>
+        <tr><th>#</th><th>Task</th><th>Owner</th><th>Start</th><th>End</th><th>Days</th><th>Notes</th></tr>
+      </thead>
+      <tbody id="task-table"></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Miscellaneous To-Dos</h2>
+    <ul class="misc" id="misc-list"></ul>
+  </section>
+
+</main>
+
+<footer>
+  Generated from <code>Cultivation_Buildout_Gantt.xlsx</code> — this is a first-draft schedule for internal review. Send corrections on durations, dependencies, or milestone dates back to the team.
+</footer>
+
+<script>
+const DATA = {"tasks": [{"id": "1", "project": "Security cameras", "owner": "Both", "start": "Jun 10", "days": 2.0, "end": "Jun 11", "wknd": false, "notes": "No dependency"}, {"id": "3", "project": "Review drawings & submit for permit", "owner": "Ali+John", "start": "Jun 12", "days": 1.0, "end": "Jun 12", "wknd": false, "notes": "Drawings received Fri 6/12"}, {"id": "8", "project": "Assemble & build remaining grow benches", "owner": "Dusty", "start": "Jun 12", "days": 5.0, "end": "Jun 18", "wknd": false, "notes": "No dependency"}, {"id": "2", "project": "Order remaining CO2 controller parts", "owner": "John", "start": "Jun 15", "days": 1.0, "end": "Jun 15", "wknd": false, "notes": "~2 hrs effort; review w/ Dusty before ordering"}, {"id": "4", "project": "Order remaining equipment & materials", "owner": "Ali+John", "start": "Jun 17", "days": 1.0, "end": "Jun 17", "wknd": false, "notes": "~1/2 day; after permit received"}, {"id": "18", "project": "Seal the concrete floor", "owner": "Dusty", "start": "Jun 19", "days": 3.0, "end": "Jun 21", "wknd": true, "notes": "Fri PM + weekend so trades aren't disrupted"}, {"id": "9", "project": "Glue trays for grow benches", "owner": "Dusty (John AM)", "start": "Jun 22", "days": 1.0, "end": "Jun 22", "wknd": false, "notes": "After #8 (benches built)"}, {"id": "10", "project": "Assemble all nutrient emitters", "owner": "Both", "start": "Jun 23", "days": 5.0, "end": "Jun 29", "wknd": false, "notes": "After #8 & #9; est. 3-5 days (plan 5)"}, {"id": "13a", "project": "Env controllers (TrolMaster) - rough-in", "owner": "Both", "start": "Jun 30", "days": 3.0, "end": "Jul 2", "wknd": false, "notes": "During rough-in framing"}, {"id": "5", "project": "Layout backing + switches/elec at penetrations", "owner": "John", "start": "Jul 3", "days": 1.0, "end": "Jul 3", "wknd": false, "notes": "~1/2 day; after rough-in framing"}, {"id": "6", "project": "Install backing for all mounted equipment", "owner": "Both", "start": "Jul 6", "days": 2.0, "end": "Jul 7", "wknd": false, "notes": "After rough-in framing"}, {"id": "11", "project": "HVAC mini-split rough-in install", "owner": "Both", "start": "Jul 8", "days": 3.0, "end": "Jul 10", "wknd": false, "notes": "After rough-in framing + inspection"}, {"id": "7", "project": "Set up RO equipment", "owner": "Both", "start": "Jul 13", "days": 5.0, "end": "Jul 17", "wknd": false, "notes": "3 days flexible + final 2 days after framing"}, {"id": "14", "project": "Vapor barrier installation", "owner": "Both (+GC)", "start": "Jul 20", "days": 2.0, "end": "Jul 21", "wknd": false, "notes": "Right before wall paneling install"}, {"id": "12", "project": "HVAC mini-split final install", "owner": "Both", "start": "Jul 23", "days": 1.0, "end": "Jul 23", "wknd": false, "notes": "After wall paneling complete"}, {"id": "13b", "project": "Env controllers (TrolMaster) - final install", "owner": "Both", "start": "Jul 24", "days": 1.0, "end": "Jul 24", "wknd": false, "notes": "After wall paneling complete"}, {"id": "15", "project": "Light fixture installation", "owner": "Both", "start": "Jul 27", "days": 3.0, "end": "Jul 29", "wknd": false, "notes": "After electrician sets 1st light / wall paneling"}, {"id": "16", "project": "Set benches & trays in flower rooms", "owner": "Both", "start": "Jul 30", "days": 1.0, "end": "Jul 30", "wknd": false, "notes": "Flower rooms completely built out"}, {"id": "17", "project": "Connect emitters back to the solenoid", "owner": "Both", "start": "Jul 31", "days": 1.0, "end": "Jul 31", "wknd": false, "notes": "After #16 (benches/trays in rooms)"}], "milestones": [{"name": "Permit received", "date": "Jun 17"}, {"name": "Rough-in framing complete", "date": "Jul 3"}, {"name": "Framing inspection passed", "date": "Jul 7"}, {"name": "Wall paneling complete", "date": "Jul 22"}, {"name": "Flower rooms built out", "date": "Jul 24"}, {"name": "Substantial completion / CO", "date": "Jul 31"}], "target": {"name": "Plants In Ground (Target)", "date": "Monday, August 3, 2026"}, "misc": ["Update supporting CUP documentation based on revised drawings", "Print Ready Set of Drawings & CUP docs for Submittal", "Email our revised floor plan to get updated SAC determination letter", "Complete It's a Wash Paperwork", "Create HVAC materials list based on revised drawings", "Add new HVAC items to B. Breakdown", "Purchase new HVAC items", "Return Irrigation Controller to Hydrobuilder", "Purchase Items to complete construction such as interior security cameras, remaining irrigation components, etc...", "Purchase Trolmaster items for fans", "Purchase runs of wire to connect Trolmaster", "Mechanical Permit Paperwork Submit to City", "Put trash in new dumpster", "'Authorized Personnel Only' signage for restricted access areas as mentioned in FPORs", "Bring Shelves from Orkla", "Pull Inflatable boat, trolling motor, frame, battery box, etc. together for Dusty", "Menard's Rebates - Take all the debit/ credit cards that we've purchased items with to the store and print all the receipts. Rebate forms can be filled out online and printed, but everything will need to be mailed to receive our rebate, that will also be sent in the mail."]};
+
+const OWNER_COLORS = {
+  "Both": "var(--purple)",
+  "Dusty (John AM)": "var(--purple)",
+  "Both (+GC)": "var(--purple)",
+  "John": "var(--blue)",
+  "Dusty": "var(--green)",
+  "Ali+John": "var(--teal)",
+};
+function colorFor(owner) {
+  return OWNER_COLORS[owner] || "var(--muted)";
+}
+
+// Target banner
+document.getElementById("target-name").textContent = DATA.target.name;
+document.getElementById("target-date").textContent = DATA.target.date;
+
+// Milestone cards
+const mWrap = document.getElementById("milestones");
+DATA.milestones.forEach(m => {
+  const div = document.createElement("div");
+  div.className = "m-card";
+  div.innerHTML = `<div class="date">${m.date}</div><div class="name">${m.name}</div>`;
+  mWrap.appendChild(div);
+});
+
+// Timeline: compute date range across tasks
+function parseShortDate(s) {
+  // "Jun 10" -> approximate day-of-year using 2026 as base year (matches schedule)
+  return new Date(`${s}, 2026`);
+}
+const allDates = DATA.tasks.flatMap(t => [parseShortDate(t.start), parseShortDate(t.end)]);
+const minDate = new Date(Math.min(...allDates));
+const maxDate = new Date(Math.max(...allDates));
+const totalSpan = (maxDate - minDate) || 1;
+
+const timeline = document.getElementById("timeline");
+DATA.tasks.forEach(t => {
+  const start = parseShortDate(t.start);
+  const end = parseShortDate(t.end);
+  const leftPct = ((start - minDate) / totalSpan) * 100;
+  const widthPct = Math.max((((end - start) || 86400000) / totalSpan) * 100, 2.5);
+
+  const row = document.createElement("div");
+  row.className = "row";
+  row.innerHTML = `
+    <div class="name">#${t.id} ${t.project}</div>
+    <div class="track">
+      <div class="bar" style="left:${leftPct}%; width:${widthPct}%; background:${colorFor(t.owner)}">${t.owner}</div>
+    </div>`;
+  timeline.appendChild(row);
+});
+// Milestone diamonds on their own row
+DATA.milestones.forEach(m => {
+  const d = parseShortDate(m.date);
+  const leftPct = ((d - minDate) / totalSpan) * 100;
+  const row = document.createElement("div");
+  row.className = "row milestone-row";
+  row.innerHTML = `
+    <div class="name">◆ ${m.name}</div>
+    <div class="track"><div class="diamond" style="left:${leftPct}%"></div></div>`;
+  timeline.appendChild(row);
+});
+
+// Task table
+const tbody = document.getElementById("task-table");
+DATA.tasks.forEach(t => {
+  const tr = document.createElement("tr");
+  tr.innerHTML = `
+    <td>${t.id}</td>
+    <td>${t.project}</td>
+    <td><span class="owner-tag" style="background:${colorFor(t.owner)}">${t.owner}</span></td>
+    <td>${t.start}</td>
+    <td>${t.end}${t.wknd ? ' <span class="wknd-tag">(wknd)</span>' : ''}</td>
+    <td>${t.days}</td>
+    <td>${t.notes || ''}</td>`;
+  tbody.appendChild(tr);
+});
+
+// Misc list
+const miscList = document.getElementById("misc-list");
+DATA.misc.forEach(item => {
+  const li = document.createElement("li");
+  li.textContent = item;
+  miscList.appendChild(li);
+});
+</script>
+
+</body>
+</html>
